@@ -4,6 +4,9 @@
 # Chasse-Doublons — trouveur de fichiers en double pour Linux (GTK3)
 # Version 1.1 (voir README.md pour les changements)
 #
+# Copyright (C) 2026 dez245
+# Logiciel libre sous licence GNU GPL v3.0 (voir le fichier LICENSE).
+#
 # Stratégie de détection (rapide pis fiable) :
 #   1. On groupe les fichiers par taille (gratuit, juste un stat()).
 #   2. Pour les tailles qui apparaissent en double, on calcule un hash

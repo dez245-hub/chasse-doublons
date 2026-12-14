@@ -257,6 +257,8 @@ jamais touchés.
 
 ## Licence
 
+Copyright (C) 2026 dez245
+
 Logiciel libre sous licence **GNU GPL v3.0** — voir le fichier `LICENSE`.
 Tu peux l'utiliser, le modifier pis le partager; les versions modifiées
 doivent rester libres elles aussi.
